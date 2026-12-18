@@ -1,0 +1,6 @@
+
+When a Kubernetes pod is stuck in CrashLoopBackOff, it means that the pod is repeatedly crashing and restarting. This can be caused by a variety of issues, such as a misconfigured container image, a problem with the container's code, or a problem with the pod's environment. To diagnose the issue, you can use the following commands:
+
+1. `kubectl describe pod <pod-name>`: This command will give you detailed information about the pod, including its status, events, and container logs. Look for any error messages or warnings that may indicate the cause of the crash.
+2. `kubectl logs <pod-name>`: This command will give you the container logs for the pod. Look for any error messages or stack traces that may indicate the cause of the crash.
+3. `kubectl get events`: This command will give you a list of all events that have occurred in the

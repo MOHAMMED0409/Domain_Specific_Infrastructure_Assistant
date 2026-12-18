@@ -1,0 +1,12 @@
+CORPUS CLEANING REPORT
+============================================================
+AWS_EC2_User_Guide.txt: 4226 retained pages, 3 skipped pages, 841028 words
+AWS_RDS_User_Guide.txt: 6633 retained pages, 25 skipped pages, 1319676 words
+AWS_S3_User_Guide.txt: 4049 retained pages, 2 skipped pages, 927303 words
+Ubuntu_Server_Guide.txt: 1212 retained pages, 9 skipped pages, 306275 words
+============================================================
+Total retained pages: 16120
+Total skipped pages: 39
+Total words: 3394282
+Output characters/bytes: 23780084
+Output file: /Users/guru/Assignment_1A/02_Preprocessed_Data/cleaned_corpus_v2.txt

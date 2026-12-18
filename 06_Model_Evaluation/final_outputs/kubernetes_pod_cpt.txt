@@ -1,0 +1,10 @@
+
+A pod stuck in CrashLoopBackOff is a common issue in Kubernetes. The pod is repeatedly restarting because it is crashing. To diagnose the issue, you can use the following commands:
+1. kubectl describe pod <pod-name> - This command provides detailed information about the pod, including the crash loop count, the container image, and the container logs.
+2. kubectl logs <pod-name> - This command provides the container logs for the pod.
+3. kubectl get events - This command provides a list of events related to the pod, including the container image, the container logs, and the crash loop count.
+Common causes of a pod stuck in CrashLoopBackOff include:
+1. Container crashes due to an error in the container image.
+2. Container crashes due to a configuration issue.
+3. Container crashes due to a resource limit issue.
+4. Container crashes due to

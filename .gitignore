@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments and local secrets
+.venv/
+.env
+
+# macOS / editor / notebook checkpoints
+.DS_Store
+.ipynb_checkpoints/
+
+# Downloaded local base models (re-download via scripts/download_model.py)
+04_Continual_Pretraining/qwen2.5-7b-4bit/
+04_Continual_Pretraining/quantized_model/
+
+# Legacy and intermediate CPT datasets (active v3.2.9 dataset is tracked)
+04_Continual_Pretraining/data/
+04_Continual_Pretraining/mlx_data/
+04_Continual_Pretraining/mlx_data_7b/
+04_Continual_Pretraining/mlx_data_7b_v2/
+04_Continual_Pretraining/mlx_data_7b_v3/
+04_Continual_Pretraining/mlx_data_7b_v3_1/
+04_Continual_Pretraining/mlx_data_7b_v3_2_1/
+04_Continual_Pretraining/mlx_data_7b_v3_2_2/
+04_Continual_Pretraining/mlx_data_7b_v3_2_3_failed_audit/
+04_Continual_Pretraining/mlx_data_7b_v3_2_4/
+04_Continual_Pretraining/mlx_data_7b_v3_2_6/
+04_Continual_Pretraining/mlx_data_7b_v3_2_7/
+04_Continual_Pretraining/mlx_data_7b_v3_2_8/
+04_Continual_Pretraining/mlx_data_7b_v3_2_failed_audit/
+
+# Legacy and intermediate LoRA adapter checkpoints (keep final adapters & configs)
+04_Continual_Pretraining/checkpoints/cpt_smoke/
+04_Continual_Pretraining/checkpoints/pretrain_adapter/
+04_Continual_Pretraining/checkpoints/cpt_7b_smoke/
+04_Continual_Pretraining/checkpoints/cpt_7b_v2_smoke/
+04_Continual_Pretraining/checkpoints/cpt_7b_v3_2_9_smoke/*.safetensors
+04_Continual_Pretraining/checkpoints/cpt_7b_v3_2_9_run1/*.safetensors
+04_Continual_Pretraining/evaluation/cpt_iter200/
+05_Instruction_Finetuning/checkpoints/instruction_lora_v1/0000*.safetensors

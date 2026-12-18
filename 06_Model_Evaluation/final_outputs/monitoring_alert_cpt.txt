@@ -1,0 +1,2 @@
+
+To investigate the issue, you can use the AWS CloudWatch console to view the CPU utilization metrics for the EC2 instance. You can also use the AWS CLI to retrieve the metrics programmatically. Once you have identified the cause of the high CPU utilization, you can take corrective actions such as adding more CPU resources to the instance, optimizing the application code, or scaling the instance up or down. You can also use AWS Auto Scaling to automatically adjust the number of instances based on CPU utilization.

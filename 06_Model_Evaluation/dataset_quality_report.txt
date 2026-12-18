@@ -1,0 +1,68 @@
+DATASET QUALITY VALIDATION REPORT
+============================================================
+Total records: 50
+
+CATEGORY DISTRIBUTION
+comparative: 12
+factual: 21
+procedural: 17
+
+QUALITY CHECKS
+Minimum output length: 30 words
+Output sentence count: 1–3
+Duplicate instructions: checked
+Duplicate outputs: checked
+Repeated instruction openings: checked
+Source references: checked
+
+INSTRUCTION OPENING FREQUENCY
+how can you ensure: 4 (8.0%)
+what is the purpose: 3 (6.0%)
+compare the process of: 2 (4.0%)
+what best practices does: 1 (2.0%)
+how does amazon ec2: 1 (2.0%)
+what does the statuscheckfailed: 1 (2.0%)
+what are amazon ebs: 1 (2.0%)
+what are system status: 1 (2.0%)
+what action can help: 1 (2.0%)
+how does the amazon: 1 (2.0%)
+what happens when you: 1 (2.0%)
+how should you configure: 1 (2.0%)
+what are the requirements: 1 (2.0%)
+how can you set: 1 (2.0%)
+compare the prerequisites for: 1 (2.0%)
+what are the prerequisites: 1 (2.0%)
+how do you automatically: 1 (2.0%)
+compare the manual connection: 1 (2.0%)
+what optional configuration settings: 1 (2.0%)
+how can you troubleshoot: 1 (2.0%)
+compare the key differences: 1 (2.0%)
+how can you use: 1 (2.0%)
+compare the use cases: 1 (2.0%)
+what is the process: 1 (2.0%)
+what is the role: 1 (2.0%)
+what should you check: 1 (2.0%)
+compare the manual selection: 1 (2.0%)
+what steps can be: 1 (2.0%)
+compare ebswritebytes and ebsiobalance: 1 (2.0%)
+what does the ebsbytebalance: 1 (2.0%)
+how do you verify: 1 (2.0%)
+why does amazon ec2: 1 (2.0%)
+what steps are required: 1 (2.0%)
+what should you do: 1 (2.0%)
+what are the key: 1 (2.0%)
+how can you create: 1 (2.0%)
+which aws cli command: 1 (2.0%)
+compare the encryption options: 1 (2.0%)
+what happens when launching: 1 (2.0%)
+how can you launch: 1 (2.0%)
+compare the use of: 1 (2.0%)
+which resources are dedicated: 1 (2.0%)
+how do you transfer: 1 (2.0%)
+how do the launch: 1 (2.0%)
+
+ISSUES FOUND
+No automated validation issues found.
+
+Manual review sample: /Users/guru/Assignment_1A/06_Model_Evaluation/manual_review_sample.jsonl
+Automated checks do not establish factual correctness. Compare sampled outputs against their source pages.

@@ -1,0 +1,1197 @@
+CPT v3.2.9 — MANUAL REVIEW SAMPLE
+Seed: 20261217 | Split: train | Records: 40
+Review: technical accuracy, coherence, extraction quality, relevance, secrets.
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=265 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=309 | TOKENS=251
+----------------------------------------------------------------------------------------------------
+3. In the navigation pane, choose Dashboard.
+4. On the Account attributes card, under Settings, choose Data protection and security.
+5. Under Block public access for AMIs, choose Manage.
+6. Select the Block new public sharing checkbox, and then choose Update.
+AWS CLI
+To enable block public access for AMIs
+Use the enable-image-block-public-access command.
+Example: For a specific Region
+aws ec2 enable-image-block-public-access \
+--region us-east-1 \
+--image-block-public-access-state block-new-sharing
+The following is example output.
+{
+"ImageBlockPublicAccessState": "block-new-sharing"
+}
+Example: For all Regions in your account
+echo -e "Region \t Public Access State" ; \
+echo -e "-------------- \t ----------------------" ; \
+for region in $(
+aws ec2 describe-regions \
+--region us-east-1 \
+--query "Regions[*].[RegionName]" \
+--output text
+);
+do (output=$(
+aws ec2 enable-image-block-public-access \
+--region $region \
+--image-block-public-access-state block-new-sharing \
+--output text)
+echo -e "$region \t $output"
+);
+Block public access for AMIs 286
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=321 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=364 | TOKENS=498
+----------------------------------------------------------------------------------------------------
+• AWS Trainium• AWS InferentiaIntel processorsAmazon EC2 instances that run on Intel processors might include the following processorfeatures. Not all instances that run on Intel processors support all of these processor features. Forinformation about which features are available for each instance type, see Amazon EC2 Instancetypes.• Intel AES New Instructions (AES-NI) — Intel AES-NI encryption instruction set improves uponthe original Advanced Encryption Standard (AES) algorithm to provide faster data protection andgreater security. All current generation EC2 instances support this processor feature.• Intel Advanced Vector Extensions (Intel AVX, Intel AVX2, and Intel AVX-512) — Intel AVX andIntel AVX2 are 256-bit, and Intel AVX-512 is a 512-bit instruction set extension designed forapplications that are Floating Point (FP) intensive. Intel AVX instructions improve performancefor applications like image and audio/video processing, scientific simulations, financial analytics,and 3D modeling and analysis. These features are only available on instances launched with HVMAMIs.• Intel Turbo Boost Technology — Intel Turbo Boost Technology processors automatically runcores faster than the base operating frequency.• Intel Deep Learning Boost (Intel DL Boost) — Accelerates AI deep learning use cases. The 2ndGen Intel Xeon Scalable processors extend Intel AVX-512 with a new Vector Neural NetworkInstruction (VNNI/INT8) that significantly increases deep learning inference performanceover previous generation Intel Xeon Scalable processors (with FP32) for image recognition/segmentation, object detection, speech recognition, language translation, recommendationsystems, reinforcement learning, and more. VNNI may not be compatible with all Linuxdistributions.The following instances support VNNI: M5n, R5n, M5dn, M5zn, R5b, R5dn, D3, D3en, and C6i. C5and C5d instances support VNNI for only 12xlarge, 24xlarge, and metal instances.Confusion can result from industry naming conventions for 64-bit CPUs. Chip manufacturerAdvanced Micro Devices (AMD) introduced the first commercially successful 64-bit architecturebased on the Intel x86 instruction set. Consequently, the architecture is widely referred to asAMD64 regardless of the chip manufacturer. Windows and several Linux distributions follow this
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=438 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=477 | TOKENS=263
+----------------------------------------------------------------------------------------------------
+Connect to the instance using SSH, and then run the following command at the command line.
+$ csrutil status
+The following is example output.
+System Integrity Protection status: enabled.
+Configuration:
+Apple Internal: enabled
+Kext Signing: disabled
+Filesystem Protections: enabled
+Debugging Restrictions: enabled
+DTrace Restrictions: enabled
+NVRAM Protections: enabled
+BaseSystem Verification: disabled
+Prerequisites for Apple silicon Mac instances
+Before you can configure the SIP settings for Apple silicon Mac instances, you must set a password
+and enable the secure token for the Amazon EBS root volume administrative user (ec2-user).
+Note
+The password and secure token are set the first time you connect to an Apple silicon Mac
+instance using the GUI. If you previously connected to the instance using the GUI, or if you
+are using an x86 Mac instance, you do not need to perform these steps.
+Note
+All macOS usernames and passwords used for macOS authentication are required to be
+between 4 and 16 characters for use with SIP settings API calls.
+To set a password and enable the secure token for the EBS root volume administrative user
+1. Connect to the instance using SSH.
+2. Set the password for the ec2-user user.
+Mac instances 454
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=564 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=598 | TOKENS=455
+----------------------------------------------------------------------------------------------------
+InstancesizeBaselinebandwidth(Mbps)Maximumbandwidth(Mbps)Baselinethroughput (MB/s,128 KiB I/O)Maximumthroughput (MB/s,128 KiB I/O)BaselineIOPS (16KiB I/O)MaximumIOPS (16KiB I/O)r8gd.8xlarge 210000 1250.0 40000r8gd.12xlarge 215000 1875.0 60000r8gd.16xlarge 220000 2500.0 80000r8gd.24xlarge 230000 3750.0 120000r8gd.48xlarge 240000 5000.0 240000r8gd.metal-24xl 230000 3750.0 120000r8gd.metal-48xl 240000 5000.0 240000r8gn.medium 1760 10000 95.00 1250.00 2500 40000r8gn.large1250 10000 156.25 1250.00 5000 40000r8gn.xlarge 12500 10000 312.50 1250.00 10000 40000r8gn.2xlarge 15000 10000 625.00 1250.00 20000 40000EBS optimization 575
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=682 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=725 | TOKENS=385
+----------------------------------------------------------------------------------------------------
+Instance
+type
+Default
+vCPUs
+Default CPU
+cores
+Default
+threads per
+core
+Valid CPU
+cores
+Valid
+threads per
+core
+166, 168,
+170, 172,
+174, 176,
+178, 180,
+182, 184,
+186, 188,
+190, 192
+m9gd.larg
+e
+2 2 1 1, 2 1
+m9gd.xlar
+ge
+4 4 1 1, 2, 3, 4 1
+m9gd.2xla
+rge
+8 8 1 1, 2, 3, 4, 5,
+6, 7, 8
+m9gd.4xla
+rge
+16 16 1 1, 2, 3, 4, 5,
+6, 7, 8, 9, 10,
+11, 12, 13,
+14, 15, 16
+m9gd.8xla
+rge
+32 32 1 1, 2, 3, 4, 5,
+6, 7, 8, 9, 10,
+11, 12, 13,
+14, 15, 16,
+17, 18, 19,
+20, 21, 22,
+23, 24, 25,
+26, 27, 28,
+29, 30, 31,
+CPU options 702
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=1441 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=1517 | TOKENS=378
+----------------------------------------------------------------------------------------------------
+the public key to the instance. It's crucial to store the private key securely on your local computer,
+because anyone with access to it can connect to your instance.
+If you prefer to use an existing key pair when you launch your test instance, feel free to skip this
+task. Otherwise, proceed to create a new key pair.
+Before you start
+Make sure you've completed the prerequisites listed in the preceding table, including signing into
+the AWS Management Console with your administrator user.
+Follow these steps to create a key pair
+1. Open the Amazon EC2 console:
+Go to https://console.aws.amazon.com/ec2/.
+2. Navigate to the Key pairs console page:
+In the navigation pane, under Network & Security, choose Key Pairs.
+• If you previously created key pairs, they appear in the table.
+• If no key pairs exist, the table is empty.
+3. Create a new key pair:
+Choose the Create key pair button (top right) to open the Create key pair web-based form,
+and enter your key pair details, as follows:
+a. Name your key pair: For Name, enter a name that will help you recognize the key pair,
+like test-instance-key-pair.
+The name can be up to 255 ASCII characters long. It can’t include leading or trailing
+spaces.
+b. Choose the key pair type: For Key pair type, choose ED25519.
+Linux instances support both RSA and ED25519 key types, while Windows instances
+support only RSA. Since you'll be launching a Linux instance in this tutorial, you can use an
+ED25519 key.
+c. Choose the private key file format: For Private key file format, choose .pem.
+This is the format in which your private key file will be saved.
+Tutorials 1494
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=2359 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=2282 | TOKENS=315
+----------------------------------------------------------------------------------------------------
+EC2Launch v2 settings attempts to parse the agent-config.yml file before it opens the dialog
+box. If the YAML configuration file does not follow the supported schema, the dialog box will show
+the following error:
+Unable to parse configuration file agent-config.yml. Review configuration
+file. Exiting application.
+Resolution
+1. Verify that the configuration file follows the supported schema.
+2. If you want to start from scratch, copy the default configuration file into agent-config.yml.
+You can use the example agent-config.yml provided in the Task Configuration section.
+3. You can also start over by deleting agent-config.yml. EC2Launch v2 settings generates an
+empty configuration file.
+task:executeScript should be unique and only invoked once
+Description
+A task cannot be repeated in the same stage.
+Resolution
+Some tasks must be input as an array, such as executeScript and executeProgram. For an example
+of how to write the script as an array, see executeScript.
+Windows event logs
+EC2Launch v2 publishes Windows event logs for important events, such as service starting,
+Windows is ready, and task success and failure. Event identifiers uniquely identify a particular
+event. Each event contains stage, task, and level information, and a description. You can set
+triggers for specific events using the event identifier.
+Event IDs provide information about an event and uniquely identify some events. The least
+significant digit of an event ID indicates the severity of an event.
+Event Least significant digit
+Success . . .0
+Windows launch agents 2259
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=2641 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=2570 | TOKENS=227
+----------------------------------------------------------------------------------------------------
+"LaunchTemplateConfigs": [
+{
+"LaunchTemplateSpecification": {
+"LaunchTemplateId": "",
+"LaunchTemplateName": "",
+"Version": ""
+},
+"Overrides": [
+{
+"InstanceType": "r5.metal",
+"MaxPrice": "",
+"SubnetId": "",
+"AvailabilityZone": "",
+"WeightedCapacity": 0.0,
+"Priority": 0.0,
+"Placement": {
+"AvailabilityZone": "",
+"Affinity": "",
+"GroupName": "",
+"PartitionNumber": 0,
+"HostId": "",
+"Tenancy": "dedicated",
+"SpreadDomain": "",
+"HostResourceGroupArn": ""
+},
+"InstanceRequirements": {
+"VCpuCount": {
+"Min": 0,
+"Max": 0
+},
+"MemoryMiB": {
+"Min": 0,
+"Max": 0
+},
+"CpuManufacturers": [
+"amd"
+],
+"MemoryGiBPerVCpu": {
+"Min": 0.0,
+"Max": 0.0
+},
+"ExcludedInstanceTypes": [
+""
+],
+Create an EC2 Fleet 2547
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=2702 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=2649 | TOKENS=336
+----------------------------------------------------------------------------------------------------
+"region": "us-east-1",
+"resources": [
+"arn:aws:ec2:us-east-1:123456789012:fleet/fleet-9bb19bc6-60d3-4fd2-ae47-
+d33e68eafa08"
+],
+"detail": {
+"description": "m3.large, ami-00068cd7555f543d5, Linux/UNIX: IPv6 is not
+supported for the instance type 'm3.large'. ",
+"sub-type": "spotFleetRequestConfigurationInvalid"
+}
+}
+The possible values for sub-type are:
+iamFleetRoleInvalid
+The EC2 Fleet does not have the required permissions to either launch or terminate an instance.
+allLaunchSpecsTemporarilyBlacklisted
+None of the configurations are valid, and several attempts to launch instances have failed. For
+more information, see the description of the event.
+spotInstanceCountLimitExceeded
+You’ve reached the limit on the number of Spot Instances that you can launch.
+spotFleetRequestConfigurationInvalid
+The configuration is not valid. For more information, see the description of the event.
+Spot Fleet event types
+Note
+Spot Fleet uses a legacy API with no planned investment. We recommend using EC2 Fleet
+or an Auto Scaling group instead. For more information, see Which is the best fleet method
+to use?.
+There are five Spot Fleet event types. For each event type, there are several sub-types.
+Event types
+Monitor your fleet using EventBridge 2626
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=3085 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=2986 | TOKENS=126
+----------------------------------------------------------------------------------------------------
+Jun 3 22:37:46 ip-172-31-2-186 kernel: [ 479.691609] [ENA_COM:ena_com_get_feature_ex] Feature 10 isn't supported // RSS HASH function configurationis not supported by thedeviceJun 3 22:37:46 ip-172-31-2-186 kernel: [ 479.694583] [ENA_COM:Elastic Network Adapter (ENA) 2963
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=3222 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=3123 | TOKENS=297
+----------------------------------------------------------------------------------------------------
+If you need to remove Open MPI 5 from the PATH environment variable, run the following
+command and remove the command from the shell startup scripts.
+$ module unload openmpi5
+Step 5: (Optional) Install Intel MPI
+Important
+Perform this step only if you intend to use Intel MPI. If you intend to only use Open MPI,
+skip this step.
+Intel MPI requires an additional installation and environment variable configuration.
+Prerequisite
+Ensure that the user performing the following steps has sudo permissions.
+To install Intel MPI
+1. To download the Intel MPI installation script, do the following
+a. Visit the Intel website.
+b. In the Intel MPI Library section of the webpage, choose the link for the Intel MPI Library
+for Linux Offline installer.
+2. Run the installation script that you downloaded in the previous step.
+$ sudo bash installation_script_name.sh
+3. In the installer, choose Accept & install.
+4. Read the Intel Improvement Program, choose the appropriate option, and then choose Begin
+Installation.
+5. When the installation completes, choose Close.
+6. By default, Intel MPI uses its embedded (internal) Libfabric. You can configure Intel MPI to use
+the Libfabric that ships with the EFA installer instead. Typically, the EFA installer ships with a
+later version of Libfabric than Intel MPI. In some cases, the Libfabric that ships with the EFA
+Get started with EFA and MPI 3100
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=4316 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=80 | TOKENS=112
+----------------------------------------------------------------------------------------------------
+11.8.3 and higher, 12.3.2and higherNo MySQL 8.0.40and higher,8.4.3 andhigherNo PostgreSQL 13.18and higher, 14.17and higher, 15.10and higher, 16.6and higher, 17.2and higher, 18.1and higherdb.m8g – general-purpose instance classes powered by AWS Graviton4 processorsSupported DB engines 34
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=5205 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=1031 | TOKENS=190
+----------------------------------------------------------------------------------------------------
+Console setting Setting description CLI option and RDS API parameter
+Database port The port that you want to access
+the DB cluster through. The default
+port is shown.
+The port can't be changed after
+the DB cluster is created.
+The firewalls at some companies
+block connections to the default
+ports. If your company firewall
+blocks the default port, enter anot
+her port for your DB cluster.
+CLI option:
+--port
+RDS API parameter:
+Port
+DB cluster
+identifier
+The name for your DB cluster.
+Name your DB clusters in the
+same way that you name your onpremises servers. Your DB cluster
+identifier can contain up to 63
+alphanumeric characters, and must
+be unique for your account in the
+AWS Region you chose.
+CLI option:
+--db-cluster-identifier
+RDS API parameter:
+DBClusterIdentifier
+Creating a Multi-AZ DB cluster 985
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=6215 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=2138 | TOKENS=412
+----------------------------------------------------------------------------------------------------
+• You might want to perform a major database version upgrade and a conversion of non-CDB to
+CDB at the same time. In this case, we recommend that you proceed as follows:
+1. Create a new RDS Custom for Oracle DB instance that uses the Oracle multitenant
+architecture.
+2. Plug in a non-CDB into your CDB root, creating it as a PDB. Make sure that the non-CDB is the
+same major version as your CDB.
+3. Convert your PDB by running the noncdb_to_pdb.sql Oracle SQL script.
+4. Validate your CDB instance.
+5. Upgrade your CDB instance.
+Considerations for RDS Custom for Oracle OS upgrades
+Note
+End of support notice: On March 31, 2027, AWS will end support for Amazon RDS Custom
+for Oracle. After March 31, 2027, you will no longer be able to access the RDS Custom for
+Oracle console or RDS Custom for Oracle resources. For more information, see RDS Custom
+for Oracle end of support.
+When you plan an OS upgrade, consider the following:
+• You can't provide your own AMI for use in an RDS Custom for Oracle CEV. You can specify either
+the default AMI, which uses Oracle Linux 8, or an AMI that has been previously used by an RDS
+Custom for Oracle CEV.
+Note
+RDS Custom for Oracle releases a new default AMI when common vulnerabilities and
+exposures are discovered. No fixed schedule is available or guaranteed. RDS Custom for
+Oracle tends to publish a new default AMI every 30 days.
+• When you upgrade the OS in your primary DB instance, you must upgrade its associated read
+replicas manually.
+• Reserve sufficient Amazon EC2 compute capacity for your instance type in your AZ before you
+begin patching the OS.
+Upgrading an RDS Custom for Oracle DB instance 2092
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=6270 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=2202 | TOKENS=341
+----------------------------------------------------------------------------------------------------
+Collation Description
+Japanese_90_CS_AS Japanese-90, case-sensitive, accent-sensitive,
+kanatype-insensitive, width-insensitive
+Japanese_90_CS_AS_KS Japanese-90, case-sensitive, accent-sensitive,
+kanatype-sensitive, width-insensitive
+Japanese_90_CS_AS_KS_SC Japanese-90, case-sensitive, accent-se
+nsitive, kanatype-sensitive, width-insensitive,
+supplementary characters
+Japanese_90_CS_AS_KS_SC_UTF8 Japanese-90, case-sensitive, accent-se
+nsitive, kanatype-sensitive, width-insensitive,
+supplementary characters, UTF8
+Japanese_90_CS_AS_KS_WS Japanese-90, case-sensitive, accent-sensitive,
+kanatype-sensitive, width-sensitive
+Japanese_90_CS_AS_KS_WS_SC Japanese-90, case-sensitive, accent-se
+nsitive, kanatype-sensitive, width-sensitive,
+supplementary characters
+Japanese_90_CS_AS_KS_WS_SC_UTF8 Japanese-90, case-sensitive, accent-se
+nsitive, kanatype-sensitive, width-sensitive,
+supplementary characters, UTF8
+Japanese_90_CS_AS_SC Japanese-90, case-sensitive, accent-sensitive,
+kanatype-insensitive, width-insensitive,
+supplementary characters
+Japanese_90_CS_AS_SC_UTF8 Japanese-90, case-sensitive, accent-sensitive,
+kanatype-insensitive, width-insensitive,
+supplementary characters, UTF8
+Japanese_90_CS_AS_WS Japanese-90, case-sensitive, accent-sensitive,
+kanatype-insensitive, width-sensitive
+RDS Custom for SQL Server requirements and limitations 2156
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=6336 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=2268 | TOKENS=381
+----------------------------------------------------------------------------------------------------
+Parameter group Parameter name Default Value Description
+Setup RDP access to
+RDS Custom for SQL
+Server instance
+No Specify whether
+to enable the RDP
+connection from
+the EC2 instance to
+the RDS Custom for
+SQL Server instance.
+By default, RDP
+connection from the
+EC2 instance to the
+DB instance is not
+configured.
+Resources created by CloudFormation
+Successfully creating the CloudFormation stack using default settings creates the following
+resources in your AWS account:
+• Symmetric encryption KMS key for encryption of data managed by RDS Custom.
+• The instance profile is is associated to an IAM role with
+AmazonRDSCustomInstanceProfileRolePolicy to provide permissions required by RDS
+Custom. For more information, see AmazonRDSCustomServiceRolePolicy in the AWS Managed
+Policy Reference Guide.
+• VPC with the CIDR range specified as the CloudFormation parameter. The default value is
+10.0.0.0/16.
+• Two private subnets with the CIDR range specified in the parameters, and two different
+Availability Zones in the AWS Region. The default values for the subnet CIDRs are
+10.0.128.0/20 and 10.0.144.0/20.
+• One public subnet with the CIDR range specified in the parameters. The default value for the
+subnet CIDR is 10.0.0.0/20. The EC2 instance resides in this subnet and can be used to connect to
+the RDS Custom instance.
+• DHCP option set for the VPC with domain name resolution to an Amazon Domain Name System
+(DNS) server.
+• Route table to associate with two private subnets and no access to the internet.
+Setting up your RDS Custom for SQL Server environment 2222
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=6509 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=2445 | TOKENS=285
+----------------------------------------------------------------------------------------------------
+Event Code Configuration
+area
+RDS event message Validation process
+SP-S2010 Root Volume
+Storage Status
+The RDS Custom
+DB instance is set
+to [Unsupported
+configuration]
+because of: Root
+volume storage is
+full. To resolve this
+issue, free up at
+least 500 MiB of
+storage space in the
+root EBS volume
+"volume-id" or
+increase the volume
+size and resize the
+C drive on the EC2
+instance "instanceid". The root volume
+size changes do
+not persist when
+you replace the EC2
+instance.
+Use the following command to
+view available storage on the root
+(C:) volume.
+(Get-PSDrive -Name C).Free /
+1MB
+For more information on modifying
+the EBS root volume, see How
+Database
+Event Code Configuration
+area
+RDS event message Validation process
+SP-S3001 SQL Server
+Shared Memory
+Protocol
+The RDS Custom
+DB instance status
+is set to [Unsuppor
+ted configuration]
+because of: The
+SQL Server shared
+You can validate this by checking:
+SQL Server Configuration
+Manager > SQL Server Network
+Configuration > Protocols for
+MSSQLSERVER> Shared Memory
+as Enabled. After you enable the
+Troubleshooting Amazon RDS Custom for SQL Server 2399
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=7298 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=3307 | TOKENS=183
+----------------------------------------------------------------------------------------------------
+Note
+On RDS for MySQL, you can choose to use delayed replication by running the
+mysql.rds_set_external_source_with_delay (RDS for MySQL major versions 8.4
+and higher) or mysql.rds_set_external_master_with_delay (RDS for MariaDB
+and RDS for MySQL major versions 8.0 and lower) stored procedure instead.
+On RDS for MySQL, one reason to use delayed replication is to turn on
+disaster recovery with the mysql.rds_start_replication_until stored procedure.
+Currently, RDS for MariaDB supports delayed replication but doesn't support the
+mysql.rds_start_replication_until procedure.
+9. On the Amazon RDS DB instance, issue the mysql.rds_start_replication command to start
+replication.
+CALL mysql.rds_start_replication;
+Configuring binary log file position replication with an external source instance 3261
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=7477 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=3477 | TOKENS=222
+----------------------------------------------------------------------------------------------------
+Lifecycle State Description When It Occurs Available Actions
+validating CEV Validation state Amazon RDS is
+validating your
+custom engine
+version (CEV). This
+asynchronous process
+may take some time
+to complete.
+Monitor the status
+until validation is
+complete.
+available The custom engine
+version (CEV)
+validation completed
+successfully.
+Custom Engine
+Version (CEV) is now
+available. Amazon
+RDS successfully
+validated your SQL
+Server ISO and
+cumulative update
+files. You can now
+create DB instances
+using this CEV.
+Create DB instances
+using this CEV
+failed RDS for SQL Server
+can't create the
+custom engine
+version (CEV) because
+the validation check
+failed.
+ISO and cumulativ
+e media validation
+failed.
+ISO validation failed.
+Check the failure
+reason in describedb-engineversion, fix any
+file issues such as
+hash mismatches or
+corrupted content,
+and then recreate
+your custom engine
+version (CEV).
+Creating a custom engine version 3431
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=7486 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=3486 | TOKENS=334
+----------------------------------------------------------------------------------------------------
+In this output, IsMajorVersionUpgrade is False for a minor version upgrade and True for a
+major version upgrade. If your new CEV isn't listed, verify that its status is available.
+Apply the version upgrade
+Apply the upgrade by modifying the DB instance to use the new CEV. By default, the upgrade
+happens during the next maintenance window. A major version upgrade also requires that you
+explicitly allow it.
+Console
+To upgrade the engine version of a DB instance
+1. Sign in to the AWS Management Console and open the Amazon RDS console at https://
+console.aws.amazon.com/rds/.
+2. In the navigation pane, choose Databases, and then choose the DB instance that you want to
+upgrade.
+3. Choose Modify.
+4. Under Settings, for DB engine version, choose the new CEV.
+5. Choose Continue.
+6. Under Summary of modifications, verify the new Engine version.
+7. For When to apply modifications, choose Apply during the next scheduled maintenance
+window or Apply immediately.
+8. Choose Modify DB instance.
+AWS CLI
+Use the modify-db-instance command. The following example applies a minor version upgrade
+immediately.
+aws rds modify-db-instance \
+--db-instance-identifier my-dev-sqlserver \
+--engine-version 17.00.5005.3.my-target-cev \
+--apply-immediately \
+--region us-west-2
+To apply the upgrade during the next maintenance window, omit --apply-immediately. For a
+major version upgrade, also include --allow-major-version-upgrade.
+Applying database version upgrades 3440
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=7974 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=3979 | TOKENS=332
+----------------------------------------------------------------------------------------------------
+This automatic reset forces RDS to completely rebuild the mirror. During this rebuild, the
+availability of the database is degraded for about 30-90 minutes until the mirror is ready
+for failover. The DB instance also experiences performance degradation in the same way it
+does during a conversion from Single-AZ to Multi-AZ. How long performance is degraded
+depends on the database storage size—the bigger the stored database, the longer the
+degradation.
+For more information on SQL Server recovery models, see Recovery models (SQL Server) in the
+Microsoft documentation.
+Determining the last failover time for Amazon RDS for SQL Server
+To determine the last failover time, use the following stored procedure:
+execute msdb.dbo.rds_failover_time;
+This procedure returns the following information.
+Output parameter Description
+errorlog_available_from Shows the time from when error logs are
+available in the log directory.
+recent_failover_time Shows the last failover time if it's available
+from the error logs. Otherwise it shows null.
+Note
+The stored procedure searches all of the available SQL Server error logs in the log directory
+to retrieve the most recent failover time. If the failover messages have been overwritten by
+SQL Server, then the procedure doesn't retrieve the failover time.
+Example of no recent failover
+This example shows the output when there is no recent failover in the error logs. No failover has
+happened since 2020-04-29 23:59:00.01.
+Determining the last failover time 3933
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=8315 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=4361 | TOKENS=319
+----------------------------------------------------------------------------------------------------
+Parameters
+auto_position_mode
+A value that indicates whether to use log file position replication or GTID-based replication:
+• 0 – Use the replication method based on binary log file position. The default is 0.
+• 1 – Use the GTID-based replication method.
+Usage notes
+The administrative user must run the mysql.rds_set_source_auto_position procedure.
+mysql.rds_set_source_delay (RDS for MySQL major versions 8.4 and higher)
+Sets the minimum number of seconds to delay replication from source database instance to
+the current read replica. Use this procedure when you are connected to a read replica to delay
+replication from its source database instance.
+Syntax
+CALL mysql.rds_set_source_delay(
+delay
+);
+Parameters
+delay
+The minimum number of seconds to delay replication from the source database instance.
+The limit for this parameter is 259,200 seconds (72 hours).
+Usage notes
+The admin user must run the mysql.rds_set_source_delay procedure.
+For disaster recovery, you can use this procedure with the mysql.rds_start_replication_until
+stored procedure or the mysql.rds_start_replication_until_gtid stored procedure. To roll
+forward changes to a delayed read replica to the time just before a disaster, you can run the
+mysql.rds_set_source_delay procedure. After the mysql.rds_start_replication_until or
+mysql.rds_start_replication_until_gtid procedure stops replication, you can promote the read
+Configuring, starting, and stopping binary log (binlog) replication 4315
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=8396 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=4443 | TOKENS=323
+----------------------------------------------------------------------------------------------------
+Oracle edition Oracle Database 19c and higher
+db.r7i.xlarge.tpc2.mem2x
+db.r7i.xlarge.tpc2.mem4x
+db.r7i.2xlarge.tpc2.mem4x
+db.r7i.2xlarge.tpc2.mem8x
+db.r7i.3xlarge.tpc2.mem4x
+db.r7i.4xlarge.tpc2.mem2x
+db.r7i.4xlarge.tpc2.mem3x
+db.r7i.4xlarge.tpc2.mem4x
+db.r6i.4xlarge.tpc2.mem4x
+db.r6i.4xlarge.tpc2.mem3x
+db.r6i.4xlarge.tpc2.mem2x
+db.r6i.2xlarge.tpc2.mem8x
+db.r6i.2xlarge.tpc2.mem4x
+db.r6i.2xlarge.tpc1.mem2x
+db.r6i.xlarge.tpc2.mem4x
+db.r6i.xlarge.tpc2.mem2x
+db.r6i.large.tpc1.mem2x
+db.r5b.4xlarge.tpc2.mem4x
+db.r5b.4xlarge.tpc2.mem3x
+db.r5b.4xlarge.tpc2.mem2x
+db.r5b.2xlarge.tpc2.mem8x
+Oracle instance classes 4397
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=8418 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=4465 | TOKENS=174
+----------------------------------------------------------------------------------------------------
+3. In the New/Select Database Connection dialog box, provide the information for your DB
+instance:
+• For Connection Name, enter a name that describes the connection, such as Oracle-RDS.
+• For Username, enter the name of the database administrator for the DB instance.
+• For Password, enter the password for the database administrator.
+• For Hostname, enter the DNS name of the DB instance.
+• For Port, enter the port number.
+• For SID, enter the DB name. You can find the DB name on the Configuration tab of your
+database details page.
+• If your DB instance uses the CDB architecture (multitenant), you can also choose Service
+Name instead of SID and enter the PDB name to connect directly to your tenant database.
+The completed dialog box should look similar to the following.
+SQL developer 4419
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=8677 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=4724 | TOKENS=299
+----------------------------------------------------------------------------------------------------
+FROM DBA_DIRECTORIES
+WHERE DIRECTORY_NAME='PRODUCT_DESCRIPTIONS';DIRECTORY_PATH
+----------------------------------------
+/rdsdbdata/userdirs/01
+The master user name for the DB instance has read and write privileges in the new directory,
+and can grant access to other users. EXECUTE privileges are not available for directories on a DB
+instance. Directories are created in your main data storage space and will consume space and I/O
+bandwidth.
+The following example drops the directory named PRODUCT_DESCRIPTIONS.
+EXEC rdsadmin.rdsadmin_util.drop_directory(p_directory_name => 'product_descriptions');
+Note
+You can also drop a directory by using the Oracle SQL command DROP DIRECTORY.
+Dropping a directory doesn't remove its contents. Because the
+rdsadmin.rdsadmin_util.create_directory procedure can reuse pathnames, files in
+dropped directories can appear in a newly created directory. Before you drop a directory, we
+recommend that you use UTL_FILE.FREMOVE to remove files from the directory. For more
+information, see FREMOVE procedure in the Oracle documentation.
+Listing files in a DB instance directory
+To list the files in a directory, use the Amazon RDS procedure
+rdsadmin.rds_file_util.listdir. This procedure isn't supported on an Oracle replica. The
+listdir procedure has the following parameters.
+Parameter name Data type Default Required Description
+p_directory varchar2 — Yes The name of the
+directory to list.
+Other tasks 4678
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=10147 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=6256 | TOKENS=215
+----------------------------------------------------------------------------------------------------
+Change Description Date
+Service-linked role permissio
+ns for Amazon RDS – Update
+to an existing policy
+Amazon RDS added a
+new Amazon CloudWatch
+namespace to AmazonRDS
+PreviewServiceRole
+Policy for PutMetric
+Data .
+This namespace is required
+for Amazon RDS to publish
+resource usage metrics.
+For more information, see
+Using condition keys to
+limit access to CloudWatch
+namespaces in the Amazon
+CloudWatch User Guide.
+June 7, 2022
+Service-linked role permissio
+ns for Amazon RDS – Update
+to an existing policy
+Amazon RDS added a
+new Amazon CloudWatch
+namespace to AmazonRDS
+BetaServiceRolePol
+icy for PutMetricData .
+This namespace is required
+for Amazon RDS to publish
+resource usage metrics.
+For more information, see
+Using condition keys to
+limit access to CloudWatch
+namespaces in the Amazon
+CloudWatch User Guide.
+June 7, 2022
+Policy updates 6210
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=10250 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=6392 | TOKENS=233
+----------------------------------------------------------------------------------------------------
+Name Default Adjustabl
+e
+Description
+Parameter groups ap-south-1: 20
+Each of the
+other supported
+Regions: 50
+Yes The maximum number of
+parameter groups
+Proxies Each supported
+Region: 20
+Yes The maximum number
+of proxies allowed in this
+account in the current
+AWS Region
+Read replicas per primary Each supported
+Region: 15
+Yes The maximum number of
+read replicas per primary
+DB instance. This quota
+cant be adjusted for
+Amazon Aurora.
+Reserved DB instances ap-south-1: 20
+Each of the
+other supported
+Regions: 40
+Yes The maximum number
+of reserved DB instances
+allowed in this account in
+the current AWS Region
+Security groups ap-south-1: 20
+Each of the
+other supported
+Regions: 25
+Yes The maximum number of
+DB security groups
+Subnets per DB subnet group Each supported
+Region: 20
+No The maximum number
+of subnets per DB subnet
+group
+Quotas in Amazon RDS 6346
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=10916 | SOURCE=AWS_S3_User_Guide.txt | PAGE=455 | TOKENS=270
+----------------------------------------------------------------------------------------------------
+using Amazon.S3;
+using Amazon.S3.Model;
+using System;
+using System.Threading.Tasks;
+namespace Amazon.DocSamples.S3
+{
+class CopyObjectTest
+{
+private const string sourceBucket = "*** provide the name of the bucket with
+source object ***";
+private const string destinationBucket = "*** provide the name of the bucket
+to copy the object to ***";
+private const string objectKey = "*** provide the name of object to copy
+***";
+private const string destObjectKey = "*** provide the destination object key
+name ***";
+// Specify your bucket region (an example region is shown).
+private static readonly RegionEndpoint bucketRegion =
+RegionEndpoint.USWest2;
+private static IAmazonS3 s3Client;
+public static void Main()
+{
+s3Client = new AmazonS3Client(bucketRegion);
+Console.WriteLine("Copying an object");
+CopyingObjectAsync().Wait();
+}
+private static async Task CopyingObjectAsync()
+{
+try
+{
+CopyObjectRequest request = new CopyObjectRequest
+{
+SourceBucket = sourceBucket,
+SourceKey = objectKey,
+DestinationBucket = destinationBucket,
+DestinationKey = destObjectKey
+};
+CopyObjectResponse response = await
+s3Client.CopyObjectAsync(request);
+}
+catch (AmazonS3Exception e)
+To copy an object API Version 2006-03-01 427
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=11262 | SOURCE=AWS_S3_User_Guide.txt | PAGE=814 | TOKENS=431
+----------------------------------------------------------------------------------------------------
+3. Choose the lambda.zip file that you created earlier, and choose Open.
+4. Choose Save.
+5. In the Runtime settings section, choose Edit.
+6. To tell the Lambda runtime which handler method in your Lambda function code to invoke,
+enter convert.handler in the Handler field.
+When you configure a function in Python, the value of the handler setting is the file name and
+the name of the handler module, separated by a dot (.). For example, convert.handler
+calls the handler method defined in the convert.py file.
+7. Choose Save.
+8. On your Lambda function page, choose the Configuration tab. In the left navigation pane on
+the Configuration tab, choose Environment variables, and then choose Edit.
+9. Choose Add environment variable. Then, enter the specified Key and Value for each of the
+following environment variables:
+• Key: DestinationBucket Value: amzn-s3-demo-destination-bucket1
+This value is the S3 bucket for output media files that you created in Step 1.
+• Key: MediaConvertRole Value: arn:aws:iam::111122223333:role/tutorialmediaconvert-role
+This value is the ARN of the IAM role for MediaConvert that you created in Step 2. Make sure
+to replace this ARN with the actual ARN of your IAM role.
+• Key: Application Value: Batch-Transcoding
+This value is the name of the application.
+10. Choose Save.
+11. (Optional) On the Configuration tab, in the General configuration section of the left
+navigation pane, choose Edit. In the Timeout field, enter 2 min 0 sec. Then, choose Save.
+Timeout is the amount of time that Lambda allows a function to run for an invocation before
+stopping it. The default is 3 seconds. Pricing is based on the amount of memory configured
+and the amount of time that your code runs. For more information, see AWS Lambda pricing.
+Tutorial: Batch-transcoding videos API Version 2006-03-01 786
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=11286 | SOURCE=AWS_S3_User_Guide.txt | PAGE=838 | TOKENS=324
+----------------------------------------------------------------------------------------------------
+wait_time=$((2**attempt)) echo "Rate limited, waiting ${wait_time}
+seconds..." sleep $wait_time
+fi
+done2. Use CloudTrail to identify the source of high request volume.
+aws logs filter-log-events \
+--log-group-name CloudTrail/S3BatchOperations \
+--filter-pattern "{ $.eventName = CreateJob || $.eventName = DescribeJob }" \
+--start-time timestamp \
+--query 'events[*].[eventTime,sourceIPAddress,userIdentity.type,eventName]'3. Review polling frequency.
+1. Avoid checking job status more than once every 30 seconds for active jobs.
+2. Use job completion notifications instead of polling when possible.
+3. Implement jitter in your polling intervals to avoid synchronized requests.
+4. Optimize your API usage patterns.
+1. Batch multiple operations when possible.
+2. Use ListJobs to get status of multiple jobs in one call.
+3. Cache job information to reduce redundant API calls.
+4. Spread job creation across time rather than creating many jobs simultaneously.
+5. Use CloudWatch metrics for API calls to monitor your request patterns.
+aws logs put-metric-filter \
+--log-group-name CloudTrail/S3BatchOperations \
+--filter-name S3BatchOpsAPICallCount \
+--filter-pattern "{ $.eventSource = s3.amazonaws.com && $.eventName =
+CreateJob }" \
+--metric-transformations \
+metricName=S3BatchOpsAPICalls,metricNamespace=Custom/
+S3BatchOps,metricValue=1Troubleshooting S3 Batch Operations API Version 2006-03-01 810
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=11493 | SOURCE=AWS_S3_User_Guide.txt | PAGE=1055 | TOKENS=494
+----------------------------------------------------------------------------------------------------
+When you specify an AWS KMS customer managed key for encryption in your directory bucket,only use the key ID or key ARN. The key alias format of the KMS key isn't supported.For more information about KMS keys for SSE-KMS, see AWS KMS keys.Using SSE-KMS for cross-account operationsWhen using encryption for cross-account operations in directory buckets, be aware of thefollowing:• If you want to grant cross-account access to your S3 objects, configure a policy of a customermanaged key to allow access from another account.• To specify a customer managed key, you must use a fully qualified KMS key ARN.Amazon S3 Bucket KeysS3 Bucket Keys are always enabled for GET and PUT operations in a directory bucket and can’tbe disabled. S3 Bucket Keys aren't supported, when you copy SSE-KMS encrypted objects fromgeneral purpose buckets to directory buckets, from directory buckets to general purpose buckets,or between directory buckets, through CopyObject, UploadPartCopy, the Copy operation in BatchOperations, or the import jobs. In this case, Amazon S3 makes a call to AWS KMS every time a copyrequest is made for a KMS-encrypted object.For Zonal endpoint (object-level) API operations except CopyObject and UploadPartCopy, youauthenticate and authorize requests through CreateSession for low latency. We recommend thatthe bucket's default encryption uses the desired encryption configuration and you don't overridethe bucket default encryption in your CreateSession requests or PUT object requests. Then, newobjects are automatically encrypted with the desired encryption settings. To encrypt new objectsin a directory bucket with SSE-KMS, you must specify SSE-KMS as the directory bucket's defaultencryption configuration with an KMS key (specifically, a customer managed key). Then, when asession is created for Zonal endpoint API operations, new objects are automatically encrypted anddecrypted with SSE-KMS and S3 Bucket Keys during the session. For more information about theencryption overriding behaviors in directory buckets, see Specifying server-side encryption withAWS KMS for new object uploads.S3 Bucket Keys are used for a time-limited period within Amazon S3, further reducing the needfor Amazon S3 to make requests to AWS KMS to complete encryption operations. For moreinformation about using S3 Bucket Keys, see Amazon S3 Bucket Keys and Reducing the cost of SSE-KMS with Amazon S3 Bucket Keys.
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=11922 | SOURCE=AWS_S3_User_Guide.txt | PAGE=1495 | TOKENS=463
+----------------------------------------------------------------------------------------------------
+AWS Resource Access Manager (AWS RAM) service to share the resource. If the grantee
+account is in the same organization as the grantor account, the shared resource is available
+immediately to the grantee. If the grantee account is not in the same organization, AWS
+RAM sends an invitation to the grantee account to accept or reject the resource grant. Then,
+to make the shared resource available, the data lake administrator in the grantee account
+must use the AWS RAM console or AWS CLI to accept the invitation. For more information
+about cross-account data sharing, see Cross-account data sharing in Lake Formation in the
+AWS Lake Formation Developer Guide.
+Console
+1. Open the AWS Lake Formation console at https://console.aws.amazon.com/
+lakeformation/, and sign in as a data lake administrator. For more information about how
+to create a data lake administrator, see Create a data lake administrator in the AWS Lake
+Formation Developer Guide.
+2. In the navigation pane, choose Data permissions, and then choose Grant.
+3. On the Grant Permissions page, under Principals, do one of the following:
+• For Amazon Athena or Amazon Redshift, choose IAM users and roles, and select the
+IAM principal you use for queries.
+• For Amazon Data Firehose, choose IAM users and roles, and select the service role that
+you created to stream to tables.
+• For Quick, choose SAML users and groups, and enter the Amazon Resource Name
+(ARN) of your Quick admin user.
+• For AWS Glue Iceberg REST endpoint access, choose IAM users and roles then select
+the IAM role you created for you client. For more information, see Create an IAM role
+for your client
+4. Under LF-Tags or catalog resources, choose Named Data Catalog resources.
+5. For Catalogs, choose the subcatalog that you created when you integrated your table
+bucket, for example, account-id:s3tablescatalog/amzn-s3-demo-bucket.
+6. For Databases, choose the S3 table bucket namespace that you created.
+7. (Optional) For Tables, choose the S3 table that you created in your table bucket.
+Access management API Version 2006-03-01 1467
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=12789 | SOURCE=AWS_S3_User_Guide.txt | PAGE=2389 | TOKENS=497
+----------------------------------------------------------------------------------------------------
+"AccessGrantsLocationId": "12a6710f-5af8-41f5-b035-0bc795bf1a2b","AccessGrantsLocationConfiguration": {"S3SubPrefix": "prefixB*"},"GrantScope": "s3://amzn-s3-demo-bucket/"}Example– List all of the access grants in an S3 Access Grants instanceYou can optionally use the following parameters to restrict the results to an S3 prefix or AWSIdentity and Access Management (IAM) identity:• Subprefix – --grant-scope s3://bucket-name/prefix*• IAM identity – --grantee-type IAM and --grantee-identifierarn:aws:iam::123456789000:role/accessGrantsConsumerRoleaws s3control list-access-grants \--account-id 111122223333Response:{"AccessGrantsList": [{"CreatedAt": "2023-06-14T17:54:46.542000+00:00","AccessGrantId": "dd8dd089-b224-4d82-95f6-975b4185bbaa","AccessGrantArn": "arn:aws:s3:us-east-2:111122223333:access-grants/default/grant/dd8dd089-b224-4d82-95f6-975b4185bbaa","Grantee": {"GranteeType": "IAM","GranteeIdentifier": "arn:aws:iam::111122223333:user/data-consumer-3"},"Permission": "READ","AccessGrantsLocationId": "23514a34-ea2e-4ddf-b425-d0d4bfcarda1","GrantScope": "s3://amzn-s3-demo-bucket/prefixA*"},{"CreatedAt": "2023-06-24T17:54:46.542000+00:00",
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=12848 | SOURCE=AWS_S3_User_Guide.txt | PAGE=2443 | TOKENS=414
+----------------------------------------------------------------------------------------------------
+specific condition keys, see Actions, resources, and condition keys for Amazon S3 in the Service
+Authorization Reference.
+For more information about the permissions to S3 API operations by S3 resource types, see
+Required permissions for Amazon S3 API operations.
+aclRequired values for common Amazon S3 requests
+To identify Amazon S3 requests that required ACLs for authorization, you can use the
+aclRequired value in Amazon S3 server access logs or AWS CloudTrail. The aclRequired value
+that appears in CloudTrail or Amazon S3 server access logs depends on which operations were
+called and certain information about the requester, object owner, and bucket owner. If no ACLs
+were required, or if you are setting the bucket-owner-full-control canned ACL, or if the
+requests are allowed by your bucket policy, the aclRequired value string is "-" in Amazon S3
+server access logs and is absent in CloudTrail.
+The following tables list the expected aclRequired values in CloudTrail or Amazon S3 server
+access logs for the various Amazon S3 API operations. You can use this information to understand
+which Amazon S3 operations depend on ACLs for authorization. In the following tables, A, B, and
+C represent the different accounts associated with the requester, object owner, and bucket owner.
+Entries with an asterisk (*) indicate any of accounts A, B, or C.
+Note
+PutObject operations in the following table, unless specified otherwise, indicate requests
+that do not set an ACL, unless the ACL is a bucket-owner-full-control ACL. A null
+value for aclRequired indicates that aclRequired is absent in AWS CloudTrail logs.
+The following table shows the aclRequired values for CloudTrail.
+Operation
+name
+Requester Object
+owner
+Bucket
+owner
+Bucket
+policy
+grants
+access
+aclRequir
+ed value
+Reason
+GetObject A A A Yes or No null Same-acco
+unt access
+ACL overview API Version 2006-03-01 2415
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=13100 | SOURCE=AWS_S3_User_Guide.txt | PAGE=2705 | TOKENS=392
+----------------------------------------------------------------------------------------------------
+AWS service returns by modifying the DNS record IP type. The following table shows the supported
+DNS record IP types and the IP address types:
+Supported IP address types DNS record IP types
+IPv4 IPv4
+IPv6 IPv6
+Dualstack Dualstack, IPv4, IPv6, Service-defined
+Configuring the service-defined DNS record IP type for Amazon S3
+If you create a gateway endpoint for Amazon S3 and configure the DNS record IP type as servicedefined and use the regional service endpoint,(such as s3.us-east-2.amazonaws.com), Amazon
+S3 returns A records to your clients. In contrast, if you create a gateway endpoint and are using a
+dual-stack service endpoint, (such as s3.dualstack.us-east-2.amazonaws.com) and select
+the DNS record IP type as service-defined, Amazon S3 returns both A and AAAA records to your
+clients.
+Similarly, if you create an interface endpoint with Private DNS enabled and choose servicedefined as the DNS record type, for the regional service endpoint, (such as, s3.useast-2.amazonaws.com), Amazon S3 returns A records to your client. Whereas, for a dualstack
+service endpoint, (such as, s3.dualstack.us-east-2.amazonaws.com), Amazon S3 returns
+both A and AAAA records. For more information, see DNS record IP type for interface endpoints and
+gateway endpoints in the VPC User Guide.
+The following table shows the supported DNS record IP types for gateway and interface endpoints:
+IP address type Supported DNS record
+IP types for S3 Gateway
+endpoints
+Supported DNS record
+IP types for S3 Interface
+endpoints
+IPv4 IPv4, service-defined* IPv4
+IPv6 IPv6, service-defined* IPv6
+AWS PrivateLink for Amazon S3 API Version 2006-03-01 2677
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=13232 | SOURCE=AWS_S3_User_Guide.txt | PAGE=2848 | TOKENS=437
+----------------------------------------------------------------------------------------------------
+Replicating existing objects with Batch Replication
+S3 Batch Replication differs from live replication, which continuously and automatically replicates
+new objects across Amazon S3 buckets. Instead, S3 Batch Replication occurs on demand on existing
+objects. You can use S3 Batch Replication to replicate the following types of objects:
+• Objects that existed before a replication configuration was in place
+• Objects that have previously been replicated
+• Objects that have failed replication
+You can replicate these objects on demand by using a Batch Operations job.
+To get started with Batch Replication, you can:
+• Initiate Batch Replication for a new replication rule or destination – You can create a one-time
+Batch Replication job when you're creating the first rule in a new replication configuration or
+when you're adding a new destination bucket to an existing configuration through the Amazon
+S3 console.
+• Initiate Batch Replication for an existing replication configuration – You can create a new
+Batch Replication job by using S3 Batch Operations through the Amazon S3 console, the AWS
+Command Line Interface (AWS CLI), the AWS SDKs, or the Amazon S3 REST API.
+When the Batch Replication job finishes, you receive a completion report. For more information
+about how to use this report to examine the job, see Tracking job status and completion reports.
+S3 Batch Replication considerations
+Before using S3 Batch Replication, review the following list of considerations:
+• Your source bucket must have an existing replication configuration. To enable replication, see
+Setting up live replication overview and Examples for configuring live replication.
+• If you have S3 Lifecycle configured for your bucket, we recommend disabling your lifecycle rules
+while the Batch Replication job is active. Doing so helps ensure parity between the source and
+destination buckets. Otherwise, these buckets could diverge, and the destination bucket won't be
+an exact replica of the source bucket. For example, consider the following scenario:
+• Your source bucket has multiple versions of an object and a delete marker on that object.
+Replicating existing objects API Version 2006-03-01 2820
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=14311 | SOURCE=AWS_S3_User_Guide.txt | PAGE=3977 | TOKENS=292
+----------------------------------------------------------------------------------------------------
+Change Description Date
+Amazon S3 Batch Operation
+s now supports managing
+objects within an S3 bucket,
+prefix, suffix, or more, in a
+single step in the Amazon S3
+console
+When creating an S3 Batch
+Operations job, you can
+specify the objects on which
+to perform the operation.
+With this feature, you can
+instead specify an entire
+bucket, prefix, suffix, creation
+date, or storage class. Batch
+Operations will then apply
+the operation to all the
+matching objects and notify
+you when the job is finished.
+For more information, see
+Performing object operations
+in bulk with Batch Operations.
+September 15, 2025
+Amazon S3 now supports
+Access Points tags for
+attribute-based access control
+(ABAC)
+Amazon S3 now supports
+tagging Access Points for
+both general purpose and
+directory buckets. Add tags
+to access points and use
+attribute-based access control
+(ABAC) to scale access. You
+can get started with tagging
+access points using the AWS
+Management Console, S3
+REST API, AWS CLI, or the
+AWS SDK. To learn more
+about using tags for ABAC,
+see Using tags for attributebased access control (ABAC).
+July 31, 2025
+API Version 2006-03-01 3949
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=14450 | SOURCE=Ubuntu_Server_Guide.txt | PAGE=78 | TOKENS=325
+----------------------------------------------------------------------------------------------------
+Automaticinstall
+The Ubuntu Installer has its own documentation for automatic (or “hands off”) installations.
+These guides from the Ubuntu Installer documentation are available for automatic installations.
+• Introduction to Automated Server installer70
+• Autoinstall quickstart71
+• Autoinstall quickstart on s390x72
+Advancedinstall
+This list of guides contains installation instructions for architecture-specific and more advanced setups. Select your preferred architecture to see which guides are available.
+amd64
+• Netboot install (page 78)
+arm64
+• Netboot install (page 82)
+• Choose between the arm64 and arm64+largemem installer options (page 86)
+ppc64el
+• Netboot install (page 88)
+• Virtual CD-ROM and Petitboot install (page 94)
+s390x
+• Install via z/VM (page 101)
+• Non-interactive IBM z/VM autoinstall (page 118)
+• Install via LPAR (page 127)
+• Non-interactive IBM Z LPAR autoinstall (page 146)
+70 https://canonical-subiquity.readthedocs-hosted.com/en/latest/intro-to-autoinstall.html
+71 https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart.html
+72 https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart-s390x.html
+77 of 1220
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=14605 | SOURCE=Ubuntu_Server_Guide.txt | PAGE=185 | TOKENS=348
+----------------------------------------------------------------------------------------------------
+Warning:
+Keep at least one well-known LUKS passphrase for recovery. TPM measurements can
+change after firmware updates, Secure Boot state changes, or some bootloader changes,
+which can prevent automatic unlock until you rebind Clevis.
+Prerequisites
+• An Ubuntu Server installation with LVM over LUKS, with Dracut as the initramfs generator
+• A system with a TPM 2.0 module
+• Root or sudo privileges
+InstallClevisandDracutintegration
+Install the necessary packages:
+$ sudo apt update && sudo apt install clevis clevis-tpm2 clevis-dracut
+clevis-luks
+BindingaLUKSvolume
+Before Dracut can auto-unlock a drive, the drive must be bound to the TPM. You can use
+Clevis to add a new key to the LUKS header, sealed against the TPM.
+First, identify the encrypted partition before binding:
+$ lsblk -f
+Look for the partition with FSTYPE set to crypto_LUKS, then use that path in the following
+command as <encrypted_partition>.
+Bind against Platform Configuration Register (PCR) 7, which tracks secure boot state. If your
+environment requires different trust guarantees, choose PCR values that match your threat
+model.
+$ sudo clevis luks bind -d <encrypted_partition> tpm2 '{"pcr_ids": "7"}'
+You will be prompted to enter the LUKS passphrase you created during installation. Clevis
+will generate a new cryptographic secret and store it in a new keyslot. It will also create a
+corresponding token linked to this new keyslot.
+184 of 1220
+====================================================================================================
+
+SPLIT=TRAIN | RECORD=15306 | SOURCE=Ubuntu_Server_Guide.txt | PAGE=880 | TOKENS=482
+----------------------------------------------------------------------------------------------------
+WWALWrite-Ahead LogWAL is a fundamental technique used in databases and storage systems to ensure datadurability and consistency. The basic principle is simple: Write what you are going todo before you do it, so if things go wrong you can always know what was happening. Inother words, before any changes are made to the actual database files, the system firstwrites a record of what it is about to do to a sequential log file. If the system crashesmid-operation, it can replay the log during recovery to complete interrupted operationsor roll them back.WANWide Area NetworkWAN is a telecommunications network that extends over a large geographical area, typically connecting multiple smaller networks (like LANs) across cities, countries, or evencontinents.WCCPWeb Cache Communication ProtocolWCCP is a Cisco-developed protocol used to transparently redirect network traffic (often web traffic) from routers or switches to caching or proxy devices. It is mainly usedto improve performance, enable content filtering, and provide load balancing and faulttolerance for web or proxy services.Web serverA web server is software (and sometimes the hardware it runs on) that serves web content to clients over the internet or an intranet using HTTP/HTTPS protocols.winbindWindows Bindwinbind is a component of Samba on Linux/UNIX systems that lets those systems useaccounts from an AD domain for logins and identity information. winbind makes a Linuxmachine “look like” a Windows client to AD, so the AD users and groups can log in toLinux and be resolved just like local Unix accounts.WireGuardWireGuard is a modern, open-source VPN protocol designed to create fast, secure, andsimple encrypted tunnels between devices. It is now built into the Linux kernel andwidely used by VPN providers because of its performance and small codebase.WLANWireless Local Area NetworkWLAN is a local area network that uses wireless communication (typically Wi-Fi) insteadof physical cables to connect devices within a limited area.WSGIWeb Server Gateway InterfaceWSGI is a specification that defines a standard interface between web servers andPython web applications or frameworks, creating portability and flexibility. It is a universal translator that allows any WSGI-compliant web server to communicate with anyWSGI-compliant Python application.WWIDWorld Wide Identifier879 of 1220
+====================================================================================================

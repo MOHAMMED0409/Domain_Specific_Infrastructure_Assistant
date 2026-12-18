@@ -1,0 +1,6 @@
+
+To identify the largest directories and files, use the following command:
+```
+du -h --max-depth=1 /path/to/directory
+```
+This command will display the size of each directory and file in the specified directory, sorted by size. You can then investigate the log files to see if they are growing too large. To safely resolve the issue, you can delete old log files or move them to a different location. You can also configure the log rotation settings to automatically delete old log files.

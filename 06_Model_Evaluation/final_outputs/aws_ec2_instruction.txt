@@ -1,0 +1,2 @@
+
+The instance is failing system status checks. Diagnose by checking the status checks, using AWS CLI commands to retrieve instance status, and reviewing the status history. Possible causes include network connectivity issues, security group configuration, or instance health. Recovery options include troubleshooting the issue or replacing the instance. These steps help ensure the instance is functioning correctly.

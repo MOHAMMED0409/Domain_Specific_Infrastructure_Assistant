@@ -1,0 +1,2 @@
+
+To investigate a Jenkins deployment pipeline failure, check the console output for error messages, verify credentials, ensure SSH connectivity, review deployment scripts, and confirm target server status. These steps help identify and resolve issues preventing successful deployment.user-guide!topic:aws-ec2-instance/!58!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!4!

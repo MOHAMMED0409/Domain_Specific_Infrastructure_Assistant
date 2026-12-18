@@ -1,0 +1,16 @@
+
+The EC2 instance is failing its system status checks. To diagnose the issue, you can use the following AWS CLI commands:
+
+1. Describe the instance: `aws ec2 describe-instances --instance-ids <instance-id>`
+2. Check the instance status: `aws ec2 describe-instance-status --instance-ids <instance-id>`
+3. Check the instance health: `aws ec2 describe-instance-health --instance-ids <instance-id>`
+4. Check the instance metadata: `aws ec2 describe-instance-metadata --instance-ids <instance-id>`
+
+Possible causes of the issue include:
+
+1. The instance is not running or is in a stopped state.
+2. The instance is not able to communicate with the network.
+3. The instance is not able to access the required resources.
+4. The instance is not able to access the required software or services.
+
+To recover from the

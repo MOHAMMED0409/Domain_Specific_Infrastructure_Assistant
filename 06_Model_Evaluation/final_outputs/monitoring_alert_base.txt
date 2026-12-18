@@ -1,0 +1,12 @@
+
+To investigate the issue, you can follow these steps:
+
+1. Check the CloudWatch metrics for the EC2 instance to determine the exact cause of the high CPU utilization. You can use the CloudWatch console or the AWS CLI to retrieve the metrics.
+
+2. Review the logs for the EC2 instance to identify any errors or warnings that may be causing the high CPU utilization. You can use the AWS CLI or the CloudWatch Logs console to retrieve the logs.
+
+3. Check the configuration of the EC2 instance to ensure that it is properly configured for the workload it is running. You can use the AWS CLI or the EC2 console to review the instance configuration.
+
+4. Review the application code to identify any inefficiencies or bottlenecks that may be causing the high CPU utilization. You can use profiling tools or performance monitoring tools to identify these issues.
+
+5. Consider scaling the EC2 instance

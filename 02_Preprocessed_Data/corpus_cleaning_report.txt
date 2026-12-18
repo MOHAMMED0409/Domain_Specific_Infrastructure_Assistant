@@ -1,0 +1,11 @@
+CORPUS CLEANING REPORT
+==================================================
+AWS_EC2_User_Guide.txt: 4229 usable pages, 5907032 characters, 868130 words
+AWS_RDS_User_Guide.txt: 6646 usable pages, 9411854 characters, 1360658 words
+AWS_S3_User_Guide.txt: 4051 usable pages, 6569954 characters, 951986 words
+Ubuntu_Server_Guide.txt: 1212 usable pages, 2131276 characters, 306317 words
+==================================================
+Total usable pages: 16138
+Total characters: 24020116
+Total words: 3487091
+Output: /Users/guru/Assignment_1A/02_Preprocessed_Data/cleaned_corpus.txt

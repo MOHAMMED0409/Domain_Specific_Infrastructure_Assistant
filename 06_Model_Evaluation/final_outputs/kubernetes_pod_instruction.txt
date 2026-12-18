@@ -1,0 +1,2 @@
+
+The 'kubectl describe pod' command provides details about the pod's lifecycle, while 'kubectl logs' shows the container's logs. Common causes include resource constraints, container crashes, or misconfigured environment variables. Corrective actions involve checking resource limits, ensuring containers are healthy, and verifying environment configurations. These steps help diagnose and resolve the issue.

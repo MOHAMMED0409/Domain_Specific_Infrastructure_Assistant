@@ -1,0 +1,6 @@
+
+The EC2 instance is failing its system status checks. To diagnose the issue, you can use the following steps:
+1. Check the instance status: Use the AWS CLI command `describe-instance-status` to check the status of the instance. This command returns information about the instance status, including the system status and the instance status.
+2. Check the instance health: Use the AWS CLI command `describe-instance-health` to check the health of the instance. This command returns information about the instance health, including the health status and the health status details.
+3. Check the instance logs: Use the AWS CLI command `describe-instance-status` to check the logs of the instance. This command returns information about the instance logs, including the log type and the log content.
+4. Check the instance network: Use the AWS CLI command `describe-instance-status` to check the network of the instance. This

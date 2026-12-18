@@ -1,0 +1,10 @@
+
+To identify the largest directories and files, use the following command:
+```
+du -sh /path/to/directory/*
+```
+This will display the size of each directory and file in the specified directory. To investigate log growth, use the following command:
+```
+tail -f /path/to/logfile
+```
+This will display the contents of the logfile as it grows. To safely resolve the issue, you can delete unnecessary files or move them to a different location. You can also increase the size of the disk or add more disks to the server.

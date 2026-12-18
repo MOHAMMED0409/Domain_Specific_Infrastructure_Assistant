@@ -1,0 +1,31 @@
+{
+  "baseline": "mlx_data_7b_v3_2_8",
+  "output": "mlx_data_7b_v3_2_9",
+  "method": "explicit human-approved exclusions only; no text rewriting",
+  "baseline_counts": {
+    "train": 15799,
+    "valid": 871
+  },
+  "output_counts": {
+    "train": 15711,
+    "valid": 871
+  },
+  "approved_decisions": 88,
+  "excluded_records": 88,
+  "kept_decisions": 0,
+  "integrity_audit": {
+    "passed": true,
+    "checks": {
+      "train_count_matches_manifest": true,
+      "train_hashes_match_manifest": true,
+      "valid_count_matches_manifest": true,
+      "valid_hashes_match_manifest": true,
+      "manifest_total_matches": true,
+      "exclusion_count_matches_approvals": true
+    },
+    "counts": {
+      "train": 15711,
+      "valid": 871
+    }
+  }
+}

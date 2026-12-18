@@ -1,0 +1,17 @@
+
+To investigate a Jenkins deployment pipeline failure, follow these steps:
+
+1. **Check the Console Output:**
+   - Go to the Jenkins job page where the pipeline is running.
+   - Click on the build number to view the console output.
+   - Look for any error messages or stack traces that might indicate what went wrong.
+   - Pay attention to the last few lines of the output, as they often contain the most relevant information about the failure.
+
+2. **Review Credentials:**
+   - Ensure that the credentials used by the pipeline are correct and have the necessary permissions.
+   - Check if the credentials are still valid and not expired.
+   - Verify that the credentials are being passed correctly to the deployment scripts.
+
+3. **SSH Connectivity:**
+   - Test the SSH connectivity to the target server from the Jenkins server.
+   - Use the `ssh` command to connect to the server and

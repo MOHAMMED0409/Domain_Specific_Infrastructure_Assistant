@@ -1,0 +1,16 @@
+model: 04_Continual_Pretraining/quantized_model
+train: true
+data: 04_Continual_Pretraining/mlx_data
+fine_tune_type: lora
+num_layers: 4
+batch_size: 1
+iters: 50
+learning_rate: 0.00001
+steps_per_report: 5
+steps_per_eval: 25
+val_batches: 2
+max_seq_length: 512
+grad_checkpoint: true
+adapter_path: 04_Continual_Pretraining/checkpoints/pretrain_adapter
+save_every: 25
+seed: 42

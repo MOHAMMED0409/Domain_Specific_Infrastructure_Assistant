@@ -1,0 +1,7 @@
+
+To investigate the cause of the failure, follow these steps:
+1. Review the console output: The console output provides information about the build process and any errors that occurred. Look for any error messages or warnings that may indicate the cause of the failure.
+2. Check credentials: Make sure that the credentials used to access the target server are correct and have the necessary permissions to perform the deployment.
+3. Verify SSH connectivity: Test the SSH connectivity to the target server to ensure that it is reachable and that the SSH keys are configured correctly.
+4. Review deployment scripts: Check the deployment scripts to ensure that they are correct and that they are performing the necessary steps to deploy the application.
+5. Check target server: Verify that the target server is running and that it has the necessary resources to perform the deployment. Check for any errors or warnings in the server logs that may indicate the cause of the failure

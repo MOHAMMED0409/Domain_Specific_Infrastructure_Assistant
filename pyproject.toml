@@ -1,0 +1,27 @@
+[project]
+name = "assignment-1a"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chatheriyan.thangaraju", email = "chatheriyan.thangaraju@qburst.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "mlx-lm[train]>=0.32.2",
+    "numpy>=2.5.5",
+    "peft>=0.22.0",
+    "pypdf>=7.4.0",
+    "requests>=2.34.2",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+assignment-1a = "assignment_1a:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"

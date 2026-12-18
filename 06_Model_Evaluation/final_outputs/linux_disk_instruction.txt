@@ -1,0 +1,2 @@
+
+To identify the largest directories and files, use the 'du' command. Investigate log growth by checking the log files. To safely resolve the issue, consider deleting old logs, compressing files, or increasing disk space. These steps help maintain system performance and prevent data loss.

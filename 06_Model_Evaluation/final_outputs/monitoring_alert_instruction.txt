@@ -1,0 +1,2 @@
+
+To investigate, check the instance's CPU metrics, review recent changes, and ensure proper configuration. Corrective actions include optimizing code, adding more instances, or upgrading instance type. These steps help resolve the issue and maintain system performance.

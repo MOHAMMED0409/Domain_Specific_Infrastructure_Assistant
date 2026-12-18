@@ -1,0 +1,1354 @@
+[
+  {
+    "record": 92,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 115,
+    "field": "AWS_SECRET_ACCESS_KEY",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 92,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 115,
+    "field": "AWS_SECRET_ACCESS_KEY",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 430,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 469,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 2332,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 2255,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 2349,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 2272,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 2349,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 2272,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 2368,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 2289,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 2417,
+    "source": "AWS_EC2_User_Guide.txt",
+    "page": 2338,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 4751,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 518,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 4795,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 577,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 4804,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 586,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 4805,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 587,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 5199,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 1025,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 5993,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 1907,
+    "field": "password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 14
+  },
+  {
+    "record": 5993,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 1907,
+    "field": "password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 14
+  },
+  {
+    "record": 6014,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 1927,
+    "field": "password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 14
+  },
+  {
+    "record": 6014,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 1927,
+    "field": "password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 14
+  },
+  {
+    "record": 6516,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2452,
+    "field": "PASSWORD",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 10
+  },
+  {
+    "record": 6600,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2550,
+    "field": "password",
+    "classification": "SHELL_VARIABLE",
+    "value_length": 11
+  },
+  {
+    "record": 6653,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2602,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 6835,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2805,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 6852,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2823,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 6854,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2825,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 6854,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2825,
+    "field": "PWD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 6855,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 2826,
+    "field": "PWD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7210,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3207,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7311,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3321,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7390,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3394,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7659,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3661,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7660,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3662,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7660,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3662,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7660,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3662,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7672,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3673,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7716,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3717,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7790,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3794,
+    "field": "PWD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7791,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3795,
+    "field": "PWD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7808,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3812,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7809,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3813,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7971,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3976,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7978,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3983,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 7991,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 3996,
+    "field": "PASSWORD",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8146,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4154,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8146,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4154,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8147,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4155,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8147,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4155,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8424,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4471,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8723,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4770,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8842,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 4889,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 8935,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5006,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9082,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5151,
+    "field": "password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 10
+  },
+  {
+    "record": 9202,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5262,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9569,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5637,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9570,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5638,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9580,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5648,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9581,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5649,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9582,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5650,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9584,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5652,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9585,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5653,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9586,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5654,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9586,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5654,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9686,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5756,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9686,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5756,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9687,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5757,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9773,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5844,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9843,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5934,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9844,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5935,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9848,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5939,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9855,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5946,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9855,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5946,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9869,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5970,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9873,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5974,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 9873,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 5974,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10002,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6103,
+    "field": "Password",
+    "classification": "LITERAL_VALUE_REQUIRES_REVIEW",
+    "value_length": 7
+  },
+  {
+    "record": 10005,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6106,
+    "field": "Pwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10012,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6113,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10013,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6114,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10018,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6119,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10019,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6120,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10162,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6281,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10163,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6282,
+    "field": "password",
+    "classification": "SHELL_VARIABLE",
+    "value_length": 11
+  },
+  {
+    "record": 10165,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6284,
+    "field": "pwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10165,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6284,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10166,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6285,
+    "field": "pwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10166,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6285,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10170,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6289,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10173,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6292,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 10253,
+    "source": "AWS_RDS_User_Guide.txt",
+    "page": 6395,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12595,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2188,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12595,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2188,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12596,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2189,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12603,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2196,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12606,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2200,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12607,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2201,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12610,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2204,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12618,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2212,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12630,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2224,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 12630,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2224,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 13348,
+    "source": "AWS_S3_User_Guide.txt",
+    "page": 2962,
+    "field": "aws_secret_access_key",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14405,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 29,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14475,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 97,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14476,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 98,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14497,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 108,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14504,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 114,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14504,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 114,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14521,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 125,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14528,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 129,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14545,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 136,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14551,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 142,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14551,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 142,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14563,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 151,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14563,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 151,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14570,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 155,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14578,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 160,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14578,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 160,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14578,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 160,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14578,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 160,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14578,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 160,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14582,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 164,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14626,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 202,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14638,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 231,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14643,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 237,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14645,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 239,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14664,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 255,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14805,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 392,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14805,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 392,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14815,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 402,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14822,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 409,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14828,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 415,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14830,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 417,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14830,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 417,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14843,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 429,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14843,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 429,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14846,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 432,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14854,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 439,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14910,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 489,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14912,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 491,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14913,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 492,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14913,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 492,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14913,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 492,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14913,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 492,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14914,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 493,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14914,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 493,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14930,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 509,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14930,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 509,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14946,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 525,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14948,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 527,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14974,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 553,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14974,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 553,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14993,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 565,
+    "field": "Password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 20
+  },
+  {
+    "record": 14994,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 566,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14995,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 567,
+    "field": "Password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 20
+  },
+  {
+    "record": 14995,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 567,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14997,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 569,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 14999,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 571,
+    "field": "Password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 20
+  },
+  {
+    "record": 14999,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 571,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15010,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 582,
+    "field": "Password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 20
+  },
+  {
+    "record": 15010,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 582,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15011,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 583,
+    "field": "Password",
+    "classification": "ANGLE_BRACKET_PLACEHOLDER",
+    "value_length": 17
+  },
+  {
+    "record": 15011,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 583,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15032,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 613,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15033,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 614,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15034,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 615,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15034,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 615,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15040,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 619,
+    "field": "passwd",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15071,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 650,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15195,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 759,
+    "field": "Password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15248,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 818,
+    "field": "password",
+    "classification": "REDACTION_PLACEHOLDER",
+    "value_length": 16
+  },
+  {
+    "record": 15632,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 1154,
+    "field": "password",
+    "classification": "SHELL_VARIABLE",
+    "value_length": 7
+  },
+  {
+    "record": 15632,
+    "source": "Ubuntu_Server_Guide.txt",
+    "page": 1154,
+    "field": "password",
+    "classification": "SHELL_VARIABLE",
+    "value_length": 7
+  }
+]

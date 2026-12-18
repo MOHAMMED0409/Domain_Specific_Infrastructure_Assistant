@@ -1,0 +1,305 @@
+CPT v3.2.9 — MANUAL REVIEW SAMPLE
+Seed: 20261217 | Split: valid | Records: 10
+Review: technical accuracy, coherence, extraction quality, relevance, secrets.
+====================================================================================================
+
+SPLIT=VALID | RECORD=62 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=1481 | TOKENS=328
+----------------------------------------------------------------------------------------------------
+Create a launch template by specifying parameters
+To create a launch template, you must specify the launch template name and at least one instance
+configuration parameter.
+For a description of each parameter, see Reference for Amazon EC2 instance configuration
+parameters.
+Console
+To create a launch template
+1. Open the Amazon EC2 console at https://console.aws.amazon.com/ec2/.
+2. In the navigation pane, choose Launch Templates, and then choose Create launch
+template.
+3. Under Launch template name and description, do the following:
+a. For Launch template name, enter a descriptive name for the launch template.
+b. For Template version description, provide a brief description of this version of the
+launch template.
+c. To tag the launch template on creation, expand Template tags, choose Add new tag,
+and then enter a tag key and value pair. Choose Add new tag again for each additional
+tag to add.
+Note
+To tag the resources that are created when an instance is launched, you must
+specify the tags under Resource tags. For more information, see Step 9 in this
+procedure.
+4. Under Application and OS Images (Amazon Machine Image), you can either keep Don't
+include in launch template selected, or choose the operating system (OS) for the instance,
+and then choose an AMI. Alternatively, you can specify a Systems Manager parameter
+instead of specifying an AMI. For more information, see Use a Systems Manager parameter
+instead of an AMI ID.
+An AMI is a template that contains the operating system and software required to launch
+an instance.
+Create 1458
+====================================================================================================
+
+SPLIT=VALID | RECORD=164 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=2632 | TOKENS=366
+----------------------------------------------------------------------------------------------------
+3. Create an alarm that triggers the scaling policy using the put-metric-alarm command.
+Scheduled scaling: Scale Spot Fleet on a schedule
+Scaling your fleet on a schedule enables you to scale your application in response to predictable
+changes in demand. By creating scheduled actions, you can instruct Spot Fleet to perform scaling
+activities at specific times. To create a scheduled action, you must specify an existing Spot Fleet,
+the time when the scaling activity must occur, and the desired minimum and maximum capacity.
+Scheduled actions can be configured to scale once or on a recurring schedule. If you needs change,
+you can edit or delete scheduled actions.
+Prerequisites
+• Scheduled actions can only be created for existing Spot Fleets. You can't create a scheduled
+action when you create a Spot Fleet.
+• The Spot Fleet request must have a request type of maintain. Automatic scaling is not
+supported for requests of type request.
+• Configure the IAM permissions required for Spot Fleet automatic scaling.
+• Review the Considerations.
+To create a one-time scheduled action
+1. Open the Amazon EC2 console at https://console.aws.amazon.com/ec2/.
+2. In the navigation pane, choose Spot Requests.
+3. Select your Spot Fleet request.
+4. Choose the Scheduled Scaling tab near the bottom of the screen. If you selected the link for
+your Spot Fleet, there is no tab; instead, scroll down to the Scheduled Scaling section.
+5. Choose Create scheduled action.
+6. For Name, specify a name for the scheduled action.
+7. Enter a value for Minimum capacity, Maximum capacity, or both.
+8. For Recurrence, choose Once.
+9. (Optional) Choose a date and time for Start time, End time, or both.
+10. Choose Create.
+Automatic scaling for Spot Fleet 2609
+====================================================================================================
+
+SPLIT=VALID | RECORD=180 | SOURCE=AWS_EC2_User_Guide.txt | PAGE=3448 | TOKENS=402
+----------------------------------------------------------------------------------------------------
+The following table lists the hash functions that are used to calculate the fingerprints for RSA and
+ED25519 key pairs that are created by Amazon EC2 and imported to Amazon EC2.
+(Linux instances) Hash functions used to calculate fingerprints
+Key pair source RSA key pairs (Windows and
+Linux)
+ED25519 key pairs (Linux)
+Created by Amazon EC2 SHA-1 SHA-256
+Imported to Amazon EC2 MD5¹ SHA-256
+¹ If you import a public RSA key to Amazon EC2, the fingerprint is calculated using an MD5 hash
+function. This is true regardless of how you created the key pair, for example, by using a third-party
+tool or by generating a new public key from an existing private key created using Amazon EC2.
+When using the same key pair in different Regions
+If you plan to use the same key pair to connect to instances in different AWS Regions, you must
+import the public key to all of the Regions in which you'll use it. If you use Amazon EC2 to create
+the key pair, you can Retrieve the public key material so that you can import the public key to the
+other Regions.
+Note
+• If you create an RSA key pair using Amazon EC2, and then you generate a public
+key from the Amazon EC2 private key, the imported public keys will have a different
+fingerprint than the original public key. This is because the fingerprint of the original
+RSA key created using Amazon EC2 is calculated using a SHA-1 hash function, while the
+fingerprint of the imported RSA keys is calculated using an MD5 hash function.
+• For ED25519 key pairs, the fingerprints will be same regardless of whether they’re
+created by Amazon EC2 or imported to Amazon EC2, because the same SHA-256 hash
+function is used to calculate the fingerprint.
+Verify the fingerprint 3425
+====================================================================================================
+
+SPLIT=VALID | RECORD=274 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=927 | TOKENS=341
+----------------------------------------------------------------------------------------------------
+Tagging Amazon RDS resources
+An Amazon RDS tag is a name-value pair that you define and associate with an Amazon RDS
+resource such as a DB instance or DB snapshot. The name is referred to as the key. Optionally, you
+can supply a value for the key.
+You can use the AWS Management Console, the AWS CLI, or the Amazon RDS API to add, list,
+and delete tags on Amazon RDS resources. When using the CLI or API, make sure to provide the
+Amazon Resource Name (ARN) for the RDS resource to work with. For more information about
+constructing an ARN, see Constructing an ARN for Amazon RDS.
+You can use tags to add metadata to your Amazon RDS resources. You can use the tags to add
+your own notations about database instances, snapshots, Aurora clusters, and so on. Doing so
+can help you to document your Amazon RDS resources. You can also use the tags with automated
+maintenance procedures.
+In particular, you can use these tags with IAM policies. You can use them to manage access to
+Amazon RDS resources and to control what actions can be applied to those resources. You can also
+use these tags to track costs by grouping expenses for similarly tagged resources.
+You can tag the following Amazon RDS resources:
+• DB instances
+• DB clusters
+• Aurora global clusters
+• DB cluster endpoints
+• Read replicas
+• DB snapshots
+• DB cluster snapshots
+• Reserved DB instances
+• Event subscriptions
+• DB option groups
+• DB parameter groups
+• DB cluster parameter groups
+• DB subnet groups
+Tagging RDS resources 881
+====================================================================================================
+
+SPLIT=VALID | RECORD=385 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=2499 | TOKENS=404
+----------------------------------------------------------------------------------------------------
+in Amazon RDS . Also, make sure to familiarize yourself with how RDS work with authentication,
+authorization, and other areas of security.
+RDS Proxy can act as an additional layer of security between client applications and the underlying
+database. For example, you can connect to the proxy using TLS 1.3, even if the underlying DB
+instance supports an older version of TLS. You can connect to the proxy using an IAM role even
+if the proxy connects to the database using the database user and password authentication
+method. By using this technique, you can enforce strong authentication requirements for database
+applications without a costly migration effort for the DB instances themselves.
+You can use the following methods of authentication with RDS Proxy:
+• Database credentials
+• Standard IAM authentication
+• End-to-end IAM authentication
+Using IAM with RDS Proxy
+RDS Proxy offers two methods of IAM authentication:
+• Standard IAM authentication: Enforce IAM authentication for connections to your proxy
+while the proxy connects to the database using credentials stored in Secrets Manager. This
+enforces IAM authentication for database access even if the databases use native password
+authentication. The proxy retrieves the database credentials from Secrets Manager and handles
+the authentication to the database on behalf of your application.
+• End-to-end IAM authentication: Enforces IAM authentication for connections directly from your
+applications to your database through the proxy. End-to-end IAM authentication simplifies your
+security configuration and avoids database credential management in Secrets Manager. This
+additional layer of security enforces IAM-based access control from the client application to the
+database.
+To use standard IAM authentication, configure your proxy to use Secrets Manager secrets
+for authentication and enable IAM authentication for client connections. Your applications
+authenticate to the proxy using IAM, while the proxy authenticates to the database using the
+credentials retrieved from Secrets Manager.
+To use end-to-end IAM authentication, configure your proxy to use IAM authentication when
+setting the default authentication scheme when creating or modifying your proxy.
+Security 2453
+====================================================================================================
+
+SPLIT=VALID | RECORD=504 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=5469 | TOKENS=374
+----------------------------------------------------------------------------------------------------
+RDS for PostgreSQL DB instance parameter list
+The following table lists some (but not all) parameters available in an RDS for PostgreSQL DB
+instance. The Apply_Type column indicates whether a parameter is static or dynamic (whether a
+reboot is required after a change). It does not indicate whether a parameter is user-modifiable.
+Some parameters in the following table might not be user-modifiable. To check whether each
+parameter is modifiable for your engine version, use the methods described earlier on this page.
+For example, the describe-db-parameters AWS CLI command returns the IsModifiable value
+for each parameter. To view all available parameters, use the describe-db-parameters AWS CLI
+command. For example, to get the list of all parameters available in the default parameter group
+for RDS for PostgreSQL version 13, run the following.
+aws rds describe-db-parameters --db-parameter-group-name default.postgres13
+You can also use the Console. Choose Parameter groups from the Amazon RDS menu, and then
+choose the parameter group from those available in your AWS Region.
+Parameter name Apply_Typ
+e
+Description
+application_name Dynamic Sets the application name to be reported in
+statistics and logs.
+archive_command Dynamic Sets the shell command that will be called to
+archive a WAL file.
+array_nulls Dynamic Enables input of NULL elements in arrays.
+authentication_tim
+eout
+Dynamic Sets the maximum allowed time to complete
+client authentication.
+autovacuum Dynamic Starts the autovacuum subprocess.
+autovacuum_analyze
+_scale_factor
+Dynamic Number of tuple inserts, updates, or deletes
+before analyze as a fraction of reltuples.
+autovacuum_analyze
+_threshold
+Dynamic Minimum number of tuple inserts, updates, or
+deletes before analyze.
+Working with parameters 5423
+====================================================================================================
+
+SPLIT=VALID | RECORD=508 | SOURCE=AWS_RDS_User_Guide.txt | PAGE=5863 | TOKENS=303
+----------------------------------------------------------------------------------------------------
+printAsterisksLine();
+// 12. Display the connection string that can be used to connect a 'mysql'
+shell to the database.
+displayConnection(dbInstance);
+printAsterisksLine();
+if (askYesNoQuestion(
+"Do you want to create a snapshot of your DB instance (y/n)? ")) {
+Aws::String snapshotID(DB_INSTANCE_IDENTIFIER + "-" +
+Aws::String(Aws::Utils::UUID::RandomUUID()));
+{
+std::cout << "Creating a snapshot named " << snapshotID << "." <<
+std::endl;
+std::cout << "This typically takes a few minutes." << std::endl;
+// 13. Create a snapshot of the DB instance.
+Aws::RDS::Model::CreateDBSnapshotRequest request;
+request.SetDBInstanceIdentifier(DB_INSTANCE_IDENTIFIER);
+request.SetDBSnapshotIdentifier(snapshotID);
+Aws::RDS::Model::CreateDBSnapshotOutcome outcome =
+client.CreateDBSnapshot(request);
+if (outcome.IsSuccess()) {
+std::cout << "Snapshot creation has started."
+<< std::endl;
+}
+else {
+std::cerr << "Error with RDS::CreateDBSnapshot. "
+<< outcome.GetError().GetMessage()
+<< std::endl;
+cleanUpResources(PARAMETER_GROUP_NAME, DB_INSTANCE_IDENTIFIER,
+client);
+return false;
+}
+}
+std::cout << "Waiting for snapshot to become available." << std::endl;
+Aws::RDS::Model::DBSnapshot snapshot;
+counter = 0;
+do {
+Learn the basics 5817
+====================================================================================================
+
+SPLIT=VALID | RECORD=578 | SOURCE=AWS_S3_User_Guide.txt | PAGE=83 | TOKENS=489
+----------------------------------------------------------------------------------------------------
+• General purpose buckets operations• General purpose buckets performance monitoringGeneral purpose buckets overviewEvery object is contained in a bucket. For example, if the object named photos/puppy.jpgis stored in the amzn-s3-demo-bucket general purpose bucket in the US West (Oregon)Region, then it is addressable by using the URL https://amzn-s3-demo-bucket.s3.uswest-2.amazonaws.com/photos/puppy.jpg. For more information, see Accessing a Bucket.• General purpose bucket quotas for commercial Regions can only be viewed and managed fromUS East (N. Virginia).• General purpose bucket quotas for AWS GovCloud (US) can only be viewed and managed fromAWS GovCloud (US-West).In terms of implementation, buckets and objects are AWS resources, and Amazon S3 providesAPIs for you to manage them. For example, you can create a bucket and upload objects using theAmazon S3 API. You can also use the Amazon S3 console to perform these operations. The consoleuses the Amazon S3 APIs to send requests to Amazon S3.This section describes how to work with general purpose buckets. For information about workingwith objects, see Amazon S3 objects overview.By default, general purpose buckets exist in a global namespace, which means that each bucketname must be unique across all AWS accounts in all the AWS Regions within a partition. A partitionis a grouping of Regions. AWS currently has four partitions: aws (Standard Regions), aws-cn (ChinaRegions), aws-us-gov (AWS GovCloud (US)), and aws-eusc (European Sovereign Cloud). Aftercreating a general purpose bucket in the shared global namespace, that bucket name is unavailablefor anyone else to create within partition. When a bucket owner deletes their bucket, the bucketname becomes available again in the global namespace for anyone to re-create.Alternatively, you can create buckets in your reserved account regional namespace to easily createpredictable bucket names with assurance that the names you want will always be available for youto use. Your account regional namespace is a subdivision of the global namespace that only youraccount can use. By creating new buckets in your account regional namespace, you have assurancethat your desired bucket names will always be available for you to use. For more information onaccount regional namespaces, see Namespaces for general purpose buckets.General purpose buckets overview API Version 2006-03-01 55
+====================================================================================================
+
+SPLIT=VALID | RECORD=677 | SOURCE=AWS_S3_User_Guide.txt | PAGE=2671 | TOKENS=326
+----------------------------------------------------------------------------------------------------
+{
+client = new AmazonS3Client(bucketRegion);
+ObjectOpsUsingClientEncryptionKeyAsync().Wait();
+}
+private static async Task ObjectOpsUsingClientEncryptionKeyAsync()
+{
+try
+{
+// Create an encryption key.
+Aes aesEncryption = Aes.Create();
+aesEncryption.KeySize = 256;
+aesEncryption.GenerateKey();
+string base64Key = Convert.ToBase64String(aesEncryption.Key);
+// 1. Upload the object.
+PutObjectRequest putObjectRequest = await
+UploadObjectAsync(base64Key);
+// 2. Download the object and verify that its contents matches what
+you uploaded.
+await DownloadObjectAsync(base64Key, putObjectRequest);
+// 3. Get object metadata and verify that the object uses AES-256
+encryption.
+await GetObjectMetadataAsync(base64Key);
+// 4. Copy both the source and target objects using server-side
+encryption with
+// a customer-provided encryption key.
+await CopyObjectAsync(aesEncryption, base64Key);
+}
+catch (AmazonS3Exception e)
+{
+Console.WriteLine("Error encountered ***. Message:'{0}' when writing
+an object", e.Message);
+}
+catch (Exception e)
+{
+Console.WriteLine("Unknown encountered on server. Message:'{0}' when
+writing an object", e.Message);
+}
+}
+private static async Task<PutObjectRequest> UploadObjectAsync(string
+base64Key)
+{
+PutObjectRequest putObjectRequest = new PutObjectRequest
+Server-side encryption API Version 2006-03-01 2643
+====================================================================================================
+
+SPLIT=VALID | RECORD=831 | SOURCE=Ubuntu_Server_Guide.txt | PAGE=312 | TOKENS=278
+----------------------------------------------------------------------------------------------------
+WireGuard VPN is the default gateway:$ ip routedefault via 192.168.122.1 dev enp1s0 proto dhcp src 192.168.122.160 metric 10010.90.90.0/24 dev wg0 proto kernel scope link src 10.90.90.1192.168.122.0/24 dev enp1s0 proto kernel scope link src 192.168.122.160 metric 100192.168.122.1 dev enp1s0 proto dhcp scope link src 192.168.122.160 metric 100That’s because WireGuard is using fwmarks and policy routing. WireGuard cannot simply setthe wg0 interface as the default gateway: that traffic needs to reach the specified endpointon port 51000/UDP outside of the VPN tunnel.If you want to dive deeper into how this works, check ip rule list, ip route list table51820, and consult the documentation on “Linux Policy Routing”.311 of 1220
+====================================================================================================
